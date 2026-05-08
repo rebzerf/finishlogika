@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="uk"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Футуристичний односторінковий сайт про життя людей на Марсі.">
+  <title>Колонія людства на Марсі</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="space-background" aria-hidden="true">
+    <span class="stars stars-small"></span>
+    <span class="stars stars-large"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Головна навігація">
+      <a class="brand" href="#hero" aria-label="Mars Human Colony">
+        <span class="brand-mark"></span>
+        MARS HUMAN COLONY
+      </a>
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Відкрити меню">
+      <label class="menu-button" for="menu-toggle" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <div class="nav-links">
+        <a href="#mission">Місія</a>
+        <a href="#base">База</a>
+        <a href="#team">Команда</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#facts">Факти</a>
+        <a href="#author">Автор</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Проєкт міжпланетної цивілізації • 2047</p>
+        <h1>Колонія людства на Марсі</h1>
+        <p class="hero-subtitle">
+          Майбутнє людства починається там, де червоний пил зустрічається з неоновим світлом
+          автономних куполів, наукових лабораторій і першого міста за межами Землі.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mission">Дослідити Марс</a>
+          <a class="btn btn-ghost" href="#base">Побачити базу</a>
+        </div>
+      </div>
+      <div class="hero-panel glass-card">
+        <span class="panel-label">Статус колонії</span>
+        <div class="signal-row">
+          <span class="signal-dot"></span>
+          <strong>Стабільний зв'язок</strong>
+        </div>
+        <ul>
+          <li><span>Екіпаж</span><strong>48 людей</strong></li>
+          <li><span>Енергія</span><strong>94%</strong></li>
+          <li><span>Кисень</span><strong>виробляється</strong></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section mission" id="mission">
+      <div class="section-heading">
+        <p class="eyebrow">Місія</p>
+        <h2>Створити другий дім для людства</h2>
+        <p>
+          Колонізація Марса потрібна не лише для дослідження космосу. Це шанс навчитися
+          будувати самодостатні міста, захищати життя в екстремальних умовах і відкривати
+          технології, які допоможуть Землі.
+        </p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card glass-card">
+          <span class="card-icon">O₂</span>
+          <h3>Виробництво кисню</h3>
+          <p>Системи перетворюють вуглекислий газ атмосфери Марса на кисень для екіпажу та ракетного палива.</p>
+        </article>
+        <article class="tech-card glass-card">
+          <span class="card-icon">☀</span>
+          <h3>Сонячна енергія</h3>
+          <p>Поля гнучких панелей накопичують енергію вдень і передають її в підземні батарейні станції.</p>
+        </article>
+        <article class="tech-card glass-card">
+          <span class="card-icon">AI</span>
+          <h3>Штучний інтелект</h3>
+          <p>AI контролює життєзабезпечення, прогнозує пилові бурі та допомагає команді ухвалювати рішення.</p>
+        </article>
+        <article class="tech-card glass-card">
+          <span class="card-icon">BIO</span>
+          <h3>Теплиці для їжі</h3>
+          <p>Біокуполи вирощують овочі, зелень і мікроводорості у замкненому циклі води та поживних речовин.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section base" id="base">
+      <div class="section-heading">
+        <p class="eyebrow">База на Марсі</p>
+        <h2>Куполи, лабораторії та центр управління під червоним небом</h2>
+      </div>
+      <div class="base-showcase">
+        <div class="base-image">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/MarsGroundHabitat.jpg?width=1600" alt="Футуристична база на поверхні Марса">
+        </div>
+        <div class="base-info glass-card">
+          <span class="panel-label">ARES-01</span>
+          <h3>Автономне поселення першої хвилі</h3>
+          <p>
+            База складається з герметичних модулів, захисних шарів марсіанського ґрунту,
+            теплиць і роботизованих платформ для будівництва нових секторів.
+          </p>
+        </div>
+      </div>
+      <div class="module-grid">
+        <article class="module-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/CHAPEA%20habitat%20%284%29.jpg?width=900" alt="Житловий модуль марсіанської бази">
+          <div>
+            <h3>Житловий модуль</h3>
+            <p>Приватні капсули, спортзона, медичний відсік і простір для відновлення психологічного балансу.</p>
+          </div>
+        </article>
+        <article class="module-card">
+          <img src="https://images.pexels.com/photos/8474429/pexels-photo-8474429.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Астронавт досліджує марсіанський ландшафт">
+          <div>
+            <h3>Лабораторія</h3>
+            <p>Центр аналізу ґрунту, льоду та мікроорганізмів, які можуть розповісти історію Червоної планети.</p>
+          </div>
+        </article>
+        <article class="module-card">
+          <img src="https://images.pexels.com/photos/8474461/pexels-photo-8474461.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Команда астронавтів на поверхні Марса">
+          <div>
+            <h3>Центр управління</h3>
+            <p>Операційний мозок колонії: навігація роверів, зв'язок із Землею та моніторинг усіх систем.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section team" id="team">
+      <div class="section-heading">
+        <p class="eyebrow">Команда</p>
+        <h2>Люди, які перетворюють Марс на дім</h2>
+      </div>
+      <div class="team-grid">
+        <article class="person-card glass-card">
+          <img src="https://images.pexels.com/photos/8474423/pexels-photo-8474423.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Інженер місії на Марсі">
+          <div class="person-info">
+            <p>Інженер</p>
+            <h3>Олена Коваль</h3>
+            <span>Системи життєзабезпечення та ремонт роботизованих модулів.</span>
+          </div>
+        </article>
+        <article class="person-card glass-card">
+          <img src="https://images.pexels.com/photos/8474709/pexels-photo-8474709.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Біолог місії на Марсі">
+          <div class="person-info">
+            <p>Біолог</p>
+            <h3>Максим Левченко</h3>
+            <span>Тепличні екосистеми, вода, ґрунт і харчова автономність.</span>
+          </div>
+        </article>
+        <article class="person-card glass-card">
+          <img src="https://images.pexels.com/photos/8474718/pexels-photo-8474718.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Пілот місії на Марсі">
+          <div class="person-info">
+            <p>Пілот</p>
+            <h3>Артем Сокол</h3>
+            <span>Посадки, орбітальні маневри та далекі експедиції роверами.</span>
+          </div>
+        </article>
+        <article class="person-card glass-card">
+          <img src="https://images.pexels.com/photos/8474461/pexels-photo-8474461.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="AI-аналітик марсіанської місії">
+          <div class="person-info">
+            <p>AI-аналітик</p>
+            <h3>Софія Данилюк</h3>
+            <span>Моделі ризику, прогнози бур і координація автономних систем.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section gallery" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">Галерея</p>
+        <h2>Марс крупним планом</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://images.pexels.com/photos/8474429/pexels-photo-8474429.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Астронавт на марсіанських схилах">
+          <figcaption>Експедиція до каньйонів</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.pexels.com/photos/8474461/pexels-photo-8474461.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Двоє астронавтів на Марсі">
+          <figcaption>Командний вихід</figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/MarsGroundHabitat.jpg?width=1200" alt="Проєкт марсіанського поселення">
+          <figcaption>Концепт поселення</figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Perseverance%20selfie%20Sol%2046.jpg?width=1200" alt="Марсохід Perseverance на поверхні Марса">
+          <figcaption>Роботизована розвідка</figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jezero%20crater%20on%20Mars%2C%20sol%204%20of%20Perseverance%20mission.png?width=1200" alt="Геологічний ландшафт Марса">
+          <figcaption>Марсіанські породи</figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jezero%20crater%20on%20Mars%2C%20sol%20213%20of%20Perseverance%20mission.png?width=1200" alt="Кратер Єзеро на Марсі">
+          <figcaption>Кратер Єзеро</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section facts" id="facts">
+      <div class="section-heading">
+        <p class="eyebrow">Цікаві факти</p>
+        <h2>Чому Марс такий особливий</h2>
+      </div>
+      <div class="fact-grid">
+        <article class="fact-card glass-card">
+          <span>24h</span>
+          <h3>Доба майже земна</h3>
+          <p>Марсіанський сол триває приблизно 24 години 39 хвилин, тому ритм життя колоністів може бути схожим на земний.</p>
+        </article>
+        <article class="fact-card glass-card">
+          <span>H₂O</span>
+          <h3>Є водяний лід</h3>
+          <p>Лід у полярних районах і під поверхнею може стати джерелом води, кисню та водню для палива.</p>
+        </article>
+        <article class="fact-card glass-card">
+          <span>21км</span>
+          <h3>Найвища гора</h3>
+          <p>Олімп на Марсі має висоту понад 21 км і є однією з найбільших вулканічних структур Сонячної системи.</p>
+        </article>
+        <article class="fact-card glass-card">
+          <span>ATM</span>
+          <h3>Пилові бурі</h3>
+          <p>Бурі можуть охоплювати величезні території, тому колонія потребує резервної енергії та герметичних шлюзів.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section author" id="author">
+      <div class="author-card glass-card">
+        <div>
+          <p class="eyebrow">Автор проєкту</p>
+          <h2>Семен Король 👑</h2>
+          <p>Я красунчик!</p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/rebzerf" target="_blank" rel="noopener">GitHub автора</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a href="#hero">Повернутися нагору</a>
+  </footer>

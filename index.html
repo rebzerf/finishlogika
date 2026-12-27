@@ -54,7 +54,7 @@
           автономних куполів, наукових лабораторій і першого міста за межами Землі.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#mission">Дослідити Марс</a>
+          <a class="order-btn" href="#mission">Дослідити Марс</a>
           <a class="btn btn-ghost" href="#base">Побачити базу</a>
         </div>
       </div>
@@ -259,4 +259,18 @@
   </main>
   <footer class="site-footer">
     <a href="#hero">Повернутися нагору</a>
+    
   </footer>
+
+<button class="order-btn">Заказать</button>
+
+<script>
+  const bttn = document.querySelector('.order-btn');
+  bttn.addEventListener('click', () => {
+    gtag('event', 'order_button_clicked');
+    console.log('krgfo');
+  });
+</script>
+  
+</body>
+</html>
